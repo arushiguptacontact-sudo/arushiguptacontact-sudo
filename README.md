@@ -6,7 +6,6 @@ I take AI systems from a customer's first problem statement to a measured, produ
 
 Six years across Accenture, KPIT Technologies, 24By7Security and EMB Global, spanning pre-sales, discovery and solution architecture. M.S. in Business Analytics (UMass Boston), AWS Solutions Architect certified.
 
-- 🌍 Based in India
 - ✉️ [arushi.gupta.contact@gmail.com](mailto:arushi.gupta.contact@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arushi-gupta25)
 
 ---
